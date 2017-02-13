@@ -19,6 +19,5 @@ end
 _putLib("myLibrary", table) --This puts the WHOLE table (called "table", contains "printHello") into _G.lib.myLibrary; that's why it's called "_putLib"
 
 _put("doSomething", mySeperateFunction) --This puts the "mySeperateFunction"-function into _G.doSomething;
-
---This is now finished and you can call _G.lib.myLibrary.printHello (or without _G) and _G.doSomething (or without _G)
 ```
+This is now finished and you can call _G.lib.myLibrary.printHello (or without _G) and _G.doSomething (or without _G)
