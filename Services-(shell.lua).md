@@ -21,3 +21,13 @@ It checks every entry in the list if the actual program exists (non-existend -->
 lib.serv.giveList()
 ```
 This return a COPY of the list with all the set values.
+
+```lua
+shell.startServ(fullPath)
+```
+This basically runs a file as a service
+
+```lua
+shell.stopServ(fullPath)
+```
+This stops a service, which was instantiated with shell.startServ()
